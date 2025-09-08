@@ -1,0 +1,58 @@
+.maincontainer
+{
+      width:100%;
+      display:flex; 
+      justify-content: center; 
+      align-items: center;
+      font-family: "Dosis", sans-serif;
+      background-color:#fff;
+}
+.box
+{
+     width:800px;
+     height:500px; 
+     background: #fff;
+     border-radius: 10px; 
+     padding-bottom: 10px;
+     
+}
+.imagesize
+{
+    width:35px;
+    height:35px;
+}
+.heading
+{
+   font-weight: bolder;
+   font-size: 20px;
+   margin-left: 7px;
+}
+.titlediv
+{
+    display: flex;
+    align-items:center;
+    margin:8px 8px 4px 8px ;
+}
+.divider
+{
+    width:160px; 
+    border:1px solid black;
+    height: 1px;
+}
+.gap
+{
+    margin-top: 10px;
+}
+.foodtype
+{
+    font-weight: bolder;
+    font-size: 20px;
+    margin-left: 7px;
+    color: rgb(122, 32, 62);
+}
+.upload
+{
+    width:60px;
+    height:60px;
+    border-radius: 5px;
+}

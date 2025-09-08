@@ -1,0 +1,14 @@
+<html>
+    <body>
+        <center>
+            <form action="/food/edit_picture" method="post" enctype="multipart/form-data">
+            <input type="hidden" name="foodid"  value="<%=data.foodid %>" >
+            <h2><%=data.foodname %></h2>
+            <img src="/images/<%=data.picture %>" width="200"><br><br>
+            <b>Select New Poster:</b><br><br>
+            <input type="file" name="picture"><br><br>
+            <input type="submit" value="Update Image">
+            </form>
+        </center>
+    </body>
+</html>
